@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="LORKA TEAM — Car Parking Multiplayer klanı. Klan kuralları ve üyelik başvurusu.">
+<meta property="og:title" content="LORKA TEAM | Klan Başvurusu">
+<meta property="og:description" content="Tutkuyla başlar, kaliteyle devam eder.">
+<title>LORKA TEAM | Klan Başvurusu</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23090909'/%3E%3Cpath d='M32 7l25 25-25 25L7 32z' fill='none' stroke='%23c6a66b' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-size='28' fill='%23c6a66b'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#090909;--panel:#111110;--gold:#c6a66b;--gold2:#e1c58e;--muted:#aaa69d;--white:#f5f2eb;--line:#ffffff17;--red:#e58b7b;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:#090909e8;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{height:74px;max-width:1180px;margin:auto;padding:0 22px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:15px;letter-spacing:5px;font:21px var(--serif);text-decoration:none}
+.mark{width:32px;height:32px;border:1px solid var(--gold);transform:rotate(45deg);display:grid;place-items:center;color:var(--gold);font-size:17px}.mark span{transform:rotate(-45deg);letter-spacing:0}
+nav{display:flex;gap:30px;align-items:center;font-size:11px;letter-spacing:2px;color:#c7c3bb}
+nav a{text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}nav a:hover,nav a[aria-current=page]{color:var(--gold2);border-color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--white);width:44px;height:44px;font-size:20px}
+.page{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.hero{min-height:calc(100svh - 74px);display:flex;align-items:center;background:linear-gradient(90deg,#050505f0,#050505b8 50%,#0505054d),linear-gradient(0deg,#090909,transparent 35%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=80') center/cover,#111}
+.container{width:100%;max-width:1180px;margin:auto;padding:0 22px}
+.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:4px;font-weight:700;margin-bottom:18px}
+h1{font:400 clamp(48px,8vw,104px)/1.02 var(--serif);letter-spacing:-2px;margin:0 0 24px}
+h1 em,h2 em{color:var(--gold2)}
+h2{font:400 clamp(34px,5vw,54px)/1.1 var(--serif);margin:0 0 14px}
+h3{font:400 21px var(--serif);margin:0 0 6px}
+.lead{color:var(--muted);max-width:520px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:50px;border:1px solid var(--gold);padding:12px 26px;letter-spacing:2px;font-size:11px;font-weight:700;background:var(--gold);color:#100e0a;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn:disabled{opacity:.55;cursor:wait;transform:none}
+.btn.outline{background:transparent;color:var(--white);border-color:#ffffff50}.btn.outline:hover{border-color:var(--gold);color:var(--gold2)}
+.block{padding:80px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.card{padding:26px;border:1px solid var(--line);background:linear-gradient(140deg,#ffffff0a,#ffffff02);transition:border-color .2s}.card:hover{border-color:#c6a66b66}
+.card p{color:var(--muted);margin:0;font-size:14px}.card b{color:var(--gold);font:400 18px var(--serif);display:block;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.chips span{border:1px solid #c6a66b55;padding:10px 18px;font-size:13px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font:19px var(--serif)}details p{color:var(--muted);margin:10px 0 0;font-size:14px}
+.narrow{max-width:760px;margin:auto;padding:52px 22px 80px}
+.sub{min-height:calc(100svh - 74px);background:radial-gradient(ellipse at 50% 0,#292319,#0a0a09 50%)}
+.rule{display:flex;gap:18px;padding:19px;border:1px solid var(--line);background:#ffffff05;margin-bottom:10px}.rule b{color:var(--gold);font:18px var(--serif)}.rule p{margin:0;font-size:14px;color:#d3d0c9}
+.agree{display:flex;gap:13px;align-items:center;padding:18px;border:1px solid #8c744b;background:#c6a66b0d;font-size:14px;margin:24px 0;cursor:pointer}
+input[type=checkbox]{accent-color:var(--gold);width:19px;height:19px;flex:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 30px}.steps div{border-top:2px solid var(--line);padding-top:10px;font-size:10px;letter-spacing:1.5px;color:#8d8980}.steps div.on{border-color:var(--gold);color:var(--gold2)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}.full{grid-column:1/-1}
+label.t{font-size:11px;letter-spacing:1.5px;color:var(--gold2);font-weight:700}
+.field input,.field select,.field textarea{width:100%;background:#10100f;border:1px solid #ffffff2b;color:var(--white);padding:14px;font-size:16px;border-radius:0;outline:0}
+.field :is(input,select,textarea):focus{border-color:var(--gold)}.field textarea{min-height:120px;resize:vertical}
+.field.bad :is(input,select,textarea){border-color:var(--red)}
+.err{color:var(--red);font-size:12px;min-height:0}.hint{font-size:12px;color:#918d85}.row{display:flex;justify-content:space-between;gap:10px}
+.form-actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:30px}
+dl{margin:0;border-top:1px solid var(--line)}dl div{padding:14px 0;border-bottom:1px solid var(--line)}dt{font-size:10px;letter-spacing:1.5px;color:var(--gold)}dd{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.done{text-align:center}.done .check{font:64px var(--serif);color:var(--gold)}.done .lead{margin-inline:auto}.done .actions{justify-content:center}
+pre{text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#10100f;border:1px solid var(--line);padding:18px;font-size:13px;max-height:280px;overflow:auto;margin:26px 0;user-select:all}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--gold2);color:#100e0a;padding:12px 20px;font-size:13px;font-weight:600;z-index:40;width:max-content;max-width:90%}
+footer{text-align:center;color:#85817a;font-size:10px;letter-spacing:2.5px;padding:30px 20px;border-top:1px solid var(--line)}footer a{color:var(--gold)}
+.hp{position:absolute;left:-9999px}
+@media(max-width:760px){
+.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:74px;background:#0d0d0c;flex-direction:column;align-items:flex-start;padding:16px 24px 24px;border-bottom:1px solid var(--line)}nav.open{display:flex}
+.grid,.form{grid-template-columns:1fr}.actions .btn{width:100%}.block{padding:56px 0}.form-actions .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="brand" href="#home"><span class="mark"><span>L</span></span>LORKA</a>
+<button class="menu" aria-label="Menü" aria-expanded="false">☰</button>
+<nav id="nav">
+<a href="#home">KLANIMIZ</a><a href="#rules">KLAN KURALLARI</a><a href="#apply">BAŞVURU</a>
+<a href="https://instagram.com/swezrnx" target="_blank" rel="noopener">KLAN SAHİBİ ↗</a>
+</nav>
+</div>
+</header>
+
+<noscript><p style="padding:20px">Bu sitenin çalışması için JavaScript açık olmalı.</p></noscript>
+
+<main>
+<!-- ANA SAYFA -->
+<div class="page" id="home">
+<section class="hero"><div class="container">
+<div class="eyebrow">LORKA TEAM — RESMÎ ÜYELİK</div>
+<h1>Tutkuyla<br><em>Başlar.</em><br>Kaliteyle<br>Devam Eder.</h1>
+<p class="lead">LORKA TEAM; otomobil tutkusunu, özenli araç tasarımlarını ve karşılıklı saygıyı önemseyen oyunculardan oluşur.</p>
+<div class="actions"><a class="btn" href="#rules">KLANA BAŞVUR ↗</a><a class="btn outline" href="#rules">KURALLARI İNCELE</a></div>
+</div></section>
+
+<section class="block"><div class="container">
+<div class="eyebrow">KLAN KÜLTÜRÜ</div><h2>Bizi <em>biz yapan.</em></h2>
+<div class="grid">
+<div class="card"><h3>Saygı</h3><p>Her üyeye ve diğer oyunculara karşı seviyeli bir iletişim.</p></div>
+<div class="card"><h3>Tasarım</h3><p>Renginden jantına kadar özenle hazırlanmış araçlar.</p></div>
+<div class="card"><h3>Birlik</h3><p>Etkinliklerde ve toplantılarda birlikte hareket eden bir ekip.</p></div>
+</div>
+<div class="chips"><span>Clean / OEM+</span><span>Stance</span><span>Sport / Track</span><span>Luxury</span><span>Drift</span></div>
+</div></section>
+
+<section class="block"><div class="container">
+<div class="eyebrow">NASIL KATILIRIM?</div><h2>Üç adımda <em>başvuru.</em></h2>
+<div class="grid">
+<div class="card"><b>01</b><h3>Kuralları oku</h3><p>Klan kurallarını incele ve onayla.</p></div>
+<div class="card"><b>02</b><h3>Formu doldur</h3><p>10 soruyu yanıtla, cevaplarını kontrol et.</p></div>
+<div class="card"><b>03</b><h3>Gönder</h3><p>Başvurunu yönetime ilet ve dönüşü bekle.</p></div>
+</div>
+</div></section>
+
+<section class="block"><div class="container">
+<div class="eyebrow">MERAK EDİLENLER</div><h2>Sık sorulan <em>sorular.</em></h2>
+<details><summary>Kimler başvurabilir?</summary><p>13 yaş ve üzeri, klan kurallarını kabul eden her CPM oyuncusu.</p></details>
+<details><summary>Oyuncu ID'mi nereden bulurum?</summary><p>Car Parking Multiplayer içinde profil ekranında görünür.</p></details>
+<details><summary>Yarım kalan formum silinir mi?</summary><p>Hayır. Yazdıkların, başvuruyu gönderene kadar bu cihazdaki tarayıcıda saklanır.</p></details>
+</div></section>
+</div>
+
+<!-- KURALLAR -->
+<div class="page sub" id="rules" hidden><div class="narrow">
+<div class="eyebrow">BAŞVURMADAN ÖNCE</div><h2 tabindex="-1">Klan <em>Kuralları.</em></h2>
+<p class="lead">LORKA TEAM üyeliği; saygı, sorumluluk ve topluluk kültürüne bağlılık gerektirir.</p>
+<div class="rule"><b>01</b><p>Tüm üyelere saygılı davran; hakaret, ayrımcılık ve gereksiz tartışmalardan uzak dur.</p></div>
+<div class="rule"><b>02</b><p>Klanın itibarını koru. Topluluk içinde ve diğer oyuncularla iletişiminde seviyeli ol.</p></div>
+<div class="rule"><b>03</b><p>Etkinlik ve toplantılara mümkün olduğunca katıl; katılamayacağın zaman yönetime haber ver.</p></div>
+<div class="rule"><b>04</b><p>Oyun içinde hile, rahatsız edici davranış veya başkalarının deneyimini bozan hareketlerde bulunma.</p></div>
+<div class="rule"><b>05</b><p>Yönetim duyurularını takip et ve ekip kararlarına saygı göster.</p></div>
+<div class="rule"><b>06</b><p>Başvuru formunda doğru ve güncel bilgiler ver. Yanlış bilgi başvurunun değerlendirme dışı kalmasına neden olabilir.</p></div>
+<label class="agree"><input id="agree" name="agree" type="checkbox">Kuralları okudum ve kabul ediyorum.</label>
+<div class="err" id="agreeErr" role="alert"></div>
+<div class="form-actions"><a class="btn outline" href="#home">← GERİ</a><button class="btn" id="toForm">ONAYLA VE DEVAM ET ↗</button></div>
+</div></div>
+
+<!-- BAŞVURU -->
+<div class="page sub" id="apply" hidden><div class="narrow">
+<div id="formArea">
+<div class="eyebrow">ÜYELİK TALEBİ</div><h2 tabindex="-1">Üyelik <em>Başvurusu.</em></h2>
+<p class="lead">Başvurun LORKA TEAM yönetimi tarafından incelenecek.</p>
+<div class="steps"><div>1 · OYUNCU</div><div>2 · TARZIN</div><div>3 · KONTROL</div></div>
+<form id="form" action="https://formspree.io/f/xeakpaok" method="POST" novalidate>
+<input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<fieldset data-step="0"><div class="form">
+<div class="field"><label class="t" for="name">01 — ADIN / TAKMA ADIN</label><input id="name" name="name" required maxlength="40" autocomplete="nickname"><div class="err"></div></div>
+<div class="field"><label class="t" for="age">02 — YAŞIN</label><input id="age" name="age" type="number" inputmode="numeric" required min="13" max="99"><div class="err"></div></div>
+<div class="field"><label class="t" for="nickname">03 — CPM OYUN İÇİ İSMİN</label><input id="nickname" name="nickname" required maxlength="40"><div class="err"></div></div>
+<div class="field"><label class="t" for="cpmid">04 — CPM OYUNCU ID'N</label><input id="cpmid" name="cpmid" required maxlength="30" autocapitalize="characters" pattern="[A-Za-z0-9_\-]{4,30}"><div class="err"></div></div>
+<div class="field"><label class="t" for="instagram">05 — INSTAGRAM (İSTEĞE BAĞLI)</label><input id="instagram" name="instagram" maxlength="31" autocapitalize="none" placeholder="@kullaniciadi" pattern="@?[A-Za-z0-9._]{1,30}"><div class="err"></div></div>
+<div class="field"><label class="t" for="experience">06 — NE KADARDIR CPM OYNUYORSUN?</label><select id="experience" name="experience" required><option value="">Seç</option><option>6 aydan az</option><option>6 ay – 1 yıl</option><option>1–2 yıl</option><option>2 yıldan fazla</option></select><div class="err"></div></div>
+</div></fieldset>
+<fieldset data-step="1" hidden><div class="form">
+<div class="field"><label class="t" for="car">07 — EN SEVDİĞİN ARAÇ</label><input id="car" name="favoritecar" required maxlength="40" placeholder="Örn. BMW M4"><div class="err"></div></div>
+<div class="field"><label class="t" for="style">08 — ARAÇ TARZIN</label><select id="style" name="style" required><option value="">Seç</option><option>Clean / OEM+</option><option>Stance</option><option>Sport / Track</option><option>Luxury</option><option>Drift</option><option>Hepsi</option></select><div class="err"></div></div>
+<div class="field full"><label class="t" for="skills">09 — TASARIM VE MODİFİYEDE NELER YAPABİLİRSİN?</label><textarea id="skills" name="skills" required minlength="10" maxlength="500" placeholder="Renk kodu, jant seçimi, araç tasarımı, fotoğraf/video çekimi vb."></textarea><div class="row"><div class="err"></div><span class="hint count"></span></div></div>
+<div class="field full"><label class="t" for="reason">10 — NEDEN LORKA TEAM?</label><textarea id="reason" name="reason" required minlength="20" maxlength="600" placeholder="Kendinden ve ekibe katacaklarından bahset..."></textarea><div class="row"><div class="err"></div><span class="hint count"></span></div></div>
+</div></fieldset>
+<fieldset data-step="2" hidden>
+<dl id="review"></dl>
+<label class="agree"><input id="consent" name="consent" type="checkbox" value="Kabul edildi">Bilgilerimin başvurumun değerlendirilmesi için LORKA TEAM yönetimiyle paylaşılmasını kabul ediyorum.</label>
+<div class="err" id="sendErr" role="alert"></div>
+</fieldset>
+<div class="form-actions"><button type="button" class="btn outline" id="back">← GERİ</button><button type="submit" class="btn" id="next">DEVAM ET ↗</button></div>
+</form>
+</div>
+<div id="done" class="done" hidden>
+<div class="check">✓</div><h2 id="doneTitle" tabindex="-1"></h2><p class="lead" id="doneText"></p>
+<pre id="doneBody"></pre>
+<div class="actions" id="doneActions">
+<button class="btn" id="sendDM">KOPYALA VE INSTAGRAM'DAN GÖNDER ↗</button>
+<button class="btn outline" id="copy">KOPYALA</button>
+<button class="btn outline" id="download">DOSYA İNDİR</button>
+</div>
+<div class="actions" style="margin-top:14px"><button class="btn outline" id="edit">CEVAPLARI DÜZENLE</button><button class="btn outline" id="reset">YENİ BAŞVURU</button></div>
+</div>
+</div></div>
+</main>
+
+<footer><div style="color:var(--gold);margin-bottom:8px">LORKA TEAM</div>RESMÎ ÜYELİK BAŞVURU SAYFASI · KLAN SAHİBİ <a href="https://instagram.com/swezrnx" target="_blank" rel="noopener">@swezrnx</a></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+const CONFIG = { instagram: "swezrnx" };
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const store = {
+  get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}},
+  del(k){try{localStorage.removeItem(k)}catch{}}
+};
+const form = $('#form'), nav = $('#nav'), menu = $('.menu');
+const LABELS = {name:'Ad / Takma ad',age:'Yaş',nickname:'CPM oyun içi ismi',cpmid:'CPM oyuncu ID',instagram:'Instagram',experience:'CPM tecrübesi',favoritecar:'En sevdiği araç',style:'Araç tarzı',skills:'Yetenekler',reason:'Katılma nedeni'};
+let step = 0, message = '', agreed = false, first = true;
+
+/* Sayfa geçişleri: tarayıcının geri tuşu da çalışır */
+function route(){
+  let id = location.hash.slice(1);
+  if(!['home','rules','apply'].includes(id)) id = 'home';
+  if(id==='apply' && !agreed){ location.replace('#rules'); return; }
+  $$('.page').forEach(p => p.hidden = p.id!==id);
+  $$('nav a[href^="#"]').forEach(a => a.getAttribute('href')==='#'+id ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  closeMenu(); window.scrollTo({top:0,behavior:'instant'});
+  if(!first) $('#'+id+' h2[tabindex]')?.focus({preventScroll:true});
+  first = false;
+}
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+menu.onclick = () => menu.setAttribute('aria-expanded', nav.classList.toggle('open'));
+nav.onclick = closeMenu;
+document.addEventListener('keydown', e => e.key==='Escape' && closeMenu());
+addEventListener('hashchange', route);
+
+$('#agree').onchange = e => { agreed = e.target.checked; store.set('lorka-agree',agreed); $('#agreeErr').textContent=''; };
+$('#toForm').onclick = () => agreed ? location.hash='apply' : $('#agreeErr').textContent='Devam etmek için kuralları kabul etmelisin.';
+
+const data = () => Object.fromEntries(Object.keys(LABELS).map(k => [k, form.elements[k].value.trim()]));
+
+function check(el){
+  const v = el.value.trim(); let m = '';
+  if(el.required && !v) m = 'Bu alan zorunlu.';
+  else if(el.name==='age' && v && !(Number.isInteger(+v) && +v>=13 && +v<=99)) m = 'Yaş 13 ile 99 arasında olmalı.';
+  else if(el.minLength>0 && v.length<el.minLength) m = `En az ${el.minLength} karakter yaz.`;
+  else if(el.pattern && v && !new RegExp('^(?:'+el.pattern+')$').test(v)) m = el.name==='cpmid' ? 'En az 4 karakter; harf ve rakam kullan.' : 'Geçerli bir kullanıcı adı yaz.';
+  const f = el.closest('.field'); f.classList.toggle('bad',!!m); f.querySelector('.err').textContent = m;
+  el.setAttribute('aria-invalid', !!m);
+  return !m;
+}
+const fieldsOf = n => $$(`[data-step="${n}"] :is(input,select,textarea)`).filter(e => e.name);
+
+function setStep(n){
+  step = n;
+  $$('fieldset').forEach(f => f.hidden = +f.dataset.step!==n);
+  $$('.steps div').forEach((d,i) => d.classList.toggle('on', i<=n));
+  $('#next').textContent = n===2 ? 'BAŞVURUYU GÖNDER ↗' : 'DEVAM ET ↗';
+  $('#back').textContent = n===0 ? '← KURALLARA DÖN' : '← GERİ';
+  $('#sendErr').textContent = '';
+  if(n===2){
+    const d = data(), list = $('#review'); list.textContent = '';
+    for(const k in LABELS){
+      const row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = LABELS[k].toLocaleUpperCase('tr'); dd.textContent = d[k] || '—';
+      row.append(dt,dd); list.append(row);
+    }
+  }
+}
+function counters(){ $$('textarea').forEach(t => t.closest('.field').querySelector('.count').textContent = `${t.value.length}/${t.maxLength}`); }
+
+form.addEventListener('input', e => {
+  if(e.target.closest('.field.bad')) check(e.target);
+  counters(); store.set('lorka-draft', data());
+});
+$('#back').onclick = () => { if(step) { setStep(step-1); scrollTo(0,0) } else location.hash='rules'; };
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if(step<2){
+    const bad = fieldsOf(step).filter(el => !check(el));
+    if(bad.length) return bad[0].focus();
+    setStep(step+1); scrollTo(0,0); return;
+  }
+  for(const n of [0,1]) if(fieldsOf(n).filter(el => !check(el)).length) return setStep(n);
+  if(!$('#consent').checked) return $('#sendErr').textContent='Göndermek için onay kutusunu işaretle.';
+  if(form.elements._gotcha.value) return;
+
+  const d = data(), no = 'LRK-' + Date.now().toString(36).toUpperCase().slice(-6);
+  message = `LORKA TEAM KLAN BAŞVURUSU\nNo: ${no}\n\n` + Object.keys(LABELS).map(k => `${LABELS[k]}: ${d[k]||'—'}`).join('\n');
+  let sent = false, failed = false;
+  const btn = $('#next'); btn.disabled = true; btn.textContent = 'GÖNDERİLİYOR…';
+  const body = new FormData(form);
+  body.append('basvuru_no', no);
+  body.append('_subject', `Yeni klan başvurusu ${no} - ${d.nickname}`);
+  const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 15000);
+  try{
+    const r = await fetch(form.action,{method:form.method,body,headers:{Accept:'application/json'},signal:ctl.signal});
+    sent = r.ok;
+  }catch{}
+  clearTimeout(timer); failed = !sent; btn.disabled = false; setStep(2);
+  showDone(sent, failed, no);
+});
+
+function showDone(sent, failed, no){
+  $('#formArea').hidden = true; $('#done').hidden = false;
+  $('#doneTitle').textContent = sent ? 'Başvurun gönderildi.' : 'Son bir adım kaldı.';
+  $('#doneText').textContent = sent ? `Başvuru numaran ${no}. Yönetim inceledikten sonra seninle iletişime geçecek.`
+    : (failed ? 'Otomatik gönderim başarısız oldu. ' : '') + `Başvurun henüz iletilmedi. Aşağıdaki düğmeyle metni kopyala ve @${CONFIG.instagram} hesabına DM olarak yapıştırıp gönder.`;
+  $('#doneBody').textContent = message;
+  $('#doneActions').hidden = sent; $('#edit').hidden = sent;
+  if(sent){ store.del('lorka-draft'); form.reset(); counters(); }
+  scrollTo(0,0); $('#doneTitle').focus({preventScroll:true});
+}
+
+let toastTimer;
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,3500)}
+function copyText(){
+  const fallback = () => {
+    const t = document.createElement('textarea'); t.value = message; document.body.append(t); t.select();
+    let ok = false; try{ok = document.execCommand('copy')}catch{} t.remove(); return ok;
+  };
+  return navigator.clipboard ? navigator.clipboard.writeText(message).then(()=>true, fallback) : Promise.resolve(fallback());
+}
+const report = ok => toast(ok ? 'Kopyalandı.' : 'Kopyalanamadı; metne basılı tutup elle kopyala.');
+$('#copy').onclick = () => copyText().then(report);
+$('#sendDM').onclick = () => {
+  const copying = copyText();
+  window.open(`https://ig.me/m/${CONFIG.instagram}`,'_blank','noopener');
+  copying.then(report);
+};
+$('#download').onclick = () => {
+  const a = document.createElement('a'), url = URL.createObjectURL(new Blob(['\ufeff'+message],{type:'text/plain;charset=utf-8'}));
+  a.href = url; a.download = 'LORKA-TEAM-Basvuru.txt'; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+function backToForm(){ $('#done').hidden=true; $('#formArea').hidden=false; setStep(0); scrollTo(0,0); }
+$('#edit').onclick = backToForm;
+$('#reset').onclick = () => { form.reset(); store.del('lorka-draft'); $('#consent').checked=false; $$('.field').forEach(f=>{f.classList.remove('bad');f.querySelector('.err').textContent=''}); counters(); backToForm(); };
+
+const draft = store.get('lorka-draft');
+if(draft) for(const k in LABELS) if(typeof draft[k]==='string') form.elements[k].value = draft[k];
+agreed = store.get('lorka-agree')===true; $('#agree').checked = agreed;
+counters(); setStep(0); route();
+</script>
+</body>
+</html>
